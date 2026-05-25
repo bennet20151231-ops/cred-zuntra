@@ -24,14 +24,14 @@ export default function Security() {
             transition={{ duration: 0.8 }}
           >
             <div className="relative">
-              {/* Outer glow */}
+              
               <div
                 className="absolute -inset-8 rounded-full opacity-20"
                 style={{
                   background: 'radial-gradient(circle, rgba(0,230,118,0.15), transparent 70%)',
                 }}
               />
-              {/* Shield SVG */}
+              
               <motion.div
                 className="relative w-56 h-56 sm:w-72 sm:h-72"
                 initial={{ scale: 0.8, opacity: 0 }}
@@ -51,25 +51,25 @@ export default function Security() {
                       <stop offset="100%" stopColor="#00B0FF" stopOpacity="0.05" />
                     </linearGradient>
                   </defs>
-                  {/* Shield outline */}
+                  
                   <path
                     d="M100 15 L175 55 L175 110 C175 150 140 180 100 195 C60 180 25 150 25 110 L25 55 Z"
                     fill="url(#shieldInner)"
                     stroke="url(#shieldGrad)"
                     strokeWidth="1.5"
                   />
-                  {/* Inner shield detail */}
+                  
                   <path
                     d="M100 35 L155 65 L155 110 C155 140 130 165 100 178 C70 165 45 140 45 110 L45 65 Z"
                     fill="none"
                     stroke="rgba(0,230,118,0.15)"
                     strokeWidth="1"
                   />
-                  {/* Lock icon in center */}
+                  
                   <rect x="82" y="95" width="36" height="28" rx="3" fill="none" stroke="url(#shieldGrad)" strokeWidth="2" />
                   <path d="M88 95 L88 82 C88 72 100 65 112 72 L112 82 L112 95" fill="none" stroke="url(#shieldGrad)" strokeWidth="2" />
                   <circle cx="100" cy="109" r="4" fill="#00E676" />
-                  {/* Scan lines */}
+                  
                   <line x1="60" y1="80" x2="140" y2="80" stroke="rgba(0,230,118,0.06)" strokeWidth="0.5" />
                   <line x1="50" y1="100" x2="150" y2="100" stroke="rgba(0,230,118,0.06)" strokeWidth="0.5" />
                   <line x1="60" y1="120" x2="140" y2="120" stroke="rgba(0,230,118,0.06)" strokeWidth="0.5" />
@@ -79,7 +79,7 @@ export default function Security() {
             </div>
           </motion.div>
 
-          {/* Right - Content */}
+          
           <motion.div
             initial={{ opacity: 0, x: 60 }}
             whileInView={{ opacity: 1, x: 0 }}

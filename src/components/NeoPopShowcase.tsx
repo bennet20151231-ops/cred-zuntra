@@ -43,7 +43,7 @@ export default function NeoPopShowcase() {
                 whileHover={{ rotateY: 5, rotateX: -3, scale: 1.02 }}
                 transition={{ duration: 0.4 }}
               >
-                {/* Metallic overlay */}
+                
                 <div
                   className="absolute inset-0 opacity-20"
                   style={{
@@ -73,7 +73,7 @@ export default function NeoPopShowcase() {
                 </div>
               </motion.div>
 
-              {/* Card glow */}
+              
               <div
                 className="absolute -inset-1 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700 -z-10"
                 style={{
@@ -84,7 +84,7 @@ export default function NeoPopShowcase() {
             </div>
           </motion.div>
 
-          {/* Interactive Elements */}
+         
           <motion.div
             className="space-y-8"
             initial={{ opacity: 0, x: 60 }}
@@ -123,7 +123,7 @@ export default function NeoPopShowcase() {
               </div>
             </div>
 
-            {/* Progress bar element */}
+            
             <div className="glass rounded-2xl p-6">
               <div className="flex justify-between mb-3">
                 <span className="text-white/60 text-xs tracking-wider uppercase">Reward Progress</span>

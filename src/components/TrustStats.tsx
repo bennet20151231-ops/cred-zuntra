@@ -74,7 +74,7 @@ export default function TrustStats() {
             </div>
           </motion.div>
 
-          {/* Right - Real-time counters */}
+          
           <motion.div
             className="space-y-6"
             initial={{ opacity: 0, x: 40 }}

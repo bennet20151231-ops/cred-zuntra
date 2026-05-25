@@ -4,7 +4,7 @@ import NeoPopButton from './NeoPopButton';
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex flex-col items-center justify-center overflow-hidden px-6">
-      {/* Background gradient */}
+     
       <div className="absolute inset-0 bg-cred-black" />
       <div
         className="absolute inset-0 opacity-60"
@@ -13,7 +13,7 @@ export default function Hero() {
             'radial-gradient(ellipse 80% 60% at 50% 40%, rgba(0,230,118,0.04) 0%, transparent 50%), radial-gradient(ellipse 60% 50% at 70% 60%, rgba(0,176,255,0.03) 0%, transparent 50%)',
         }}
       />
-      {/* Animated orbs */}
+    
       <motion.div
         className="absolute top-1/4 left-1/4 w-96 h-96 rounded-full opacity-[0.02]"
         style={{ background: 'radial-gradient(circle, #00E676, transparent)' }}
@@ -27,7 +27,7 @@ export default function Hero() {
         transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
       />
 
-      {/* Content */}
+      
       <div className="relative z-10 text-center max-w-5xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -74,7 +74,7 @@ export default function Hero() {
           </NeoPopButton>
         </motion.div>
 
-        {/* Scroll indicator */}
+       
         <motion.div
           className="absolute bottom-8 left-1/2 -translate-x-1/2"
           animate={{ y: [0, 8, 0] }}
